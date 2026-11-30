@@ -5,7 +5,7 @@ A free worldwide weather forecast for planning ahead: the weather now, the next 
 you can plan a run, a braai or a trip around it.
 
 Weather is a static React app hosted on Amplify at `https://weather.mynger.com`, like Memories. DeepDiary shows it
-on its Weather page in a frame. Weather has no accounts and stores nothing on a server.
+on its Weather page in a frame, and Mynger shows it on its Apps page. Weather has no accounts and stores nothing on a server.
 
 ## How it works
 
@@ -31,8 +31,8 @@ on its Weather page in a frame. Weather has no accounts and stores nothing on a 
 - **Recent places** (up to 6) are remembered in the browser's local storage.
 - **Light and dark** follow the device's setting. Inside DeepDiary they follow DeepDiary, which sends a
   `MYNGER_COLOR_MODE` message to the frame. DeepDiary sends Weather nothing else: no sign-in token, no user data.
-- [customHttp.yml](customHttp.yml) sets Amplify's headers. Its `frame-ancestors` rule means only DeepDiary may
-  show Weather in a frame.
+- [customHttp.yml](customHttp.yml) sets Amplify's headers. Its `frame-ancestors` rule means only DeepDiary and
+  Mynger may show Weather in a frame.
 
 ```plantuml
 @startuml
