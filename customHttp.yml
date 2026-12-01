@@ -2,7 +2,7 @@ customHeaders:
   - pattern: '**'
     headers:
       - key: Content-Security-Policy
-        value: "frame-ancestors 'self' https://deepdiary.mynger.com https://master.d3bu6ybgpdrmno.amplifyapp.com"
+        value: "frame-ancestors 'self' https://deepdiary.mynger.com https://master.d3bu6ybgpdrmno.amplifyapp.com https://mynger.com https://www.mynger.com"
       - key: X-Content-Type-Options
         value: nosniff
       - key: Referrer-Policy
